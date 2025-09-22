@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Promedio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Promedio de Calificaciones</h1>
+    <form id="gradesForm">
+      <table>
+        <thead>
+          <tr>
+            <th>Materia</th>
+            <th>Parcial 1</th>
+            <th>Parcial 2</th>
+            <th>Parcial 3</th>
+            <th>Final</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Redes de información empresarial</td>
+            <td><input type="number" min="0" max="100" id="redes1"></td>
+            <td><input type="number" min="0" max="100" id="redes2"></td>
+            <td><input type="number" min="0" max="100" id="redes3"></td>
+            <td id="final-redes">-</td>
+          </tr>
+          <tr>
+            <td>Aprendizaje máquina</td>
+            <td><input type="number" min="0" max="100" id="aprendizaje1"></td>
+            <td><input type="number" min="0" max="100" id="aprendizaje2"></td>
+            <td><input type="number" min="0" max="100" id="aprendizaje3"></td>
+            <td id="final-aprendizaje">-</td>
+          </tr>
+          <tr>
+            <td>Optimización inteligente</td>
+            <td><input type="number" min="0" max="100" id="optimizacion1"></td>
+            <td><input type="number" min="0" max="100" id="optimizacion2"></td>
+            <td><input type="number" min="0" max="100" id="optimizacion3"></td>
+            <td id="final-optimizacion">-</td>
+          </tr>
+          <tr>
+            <td>Programación de base de datos</td>
+            <td><input type="number" min="0" max="100" id="bd1"></td>
+            <td><input type="number" min="0" max="100" id="bd2"></td>
+            <td><input type="number" min="0" max="100" id="bd3"></td>
+            <td id="final-bd">-</td>
+          </tr>
+          <tr>
+            <td>Programación web</td>
+            <td><input type="number" min="0" max="100" id="web1"></td>
+            <td><input type="number" min="0" max="100" id="web2"></td>
+            <td><input type="number" min="0" max="100" id="web3"></td>
+            <td id="final-web">-</td>
+          </tr>
+          <tr>
+            <td>Paradigmas de desarrollo</td>
+            <td><input type="number" min="0" max="100" id="paradigmas1"></td>
+            <td><input type="number" min="0" max="100" id="paradigmas2"></td>
+            <td><input type="number" min="0" max="100" id="paradigmas3"></td>
+            <td id="final-paradigmas">-</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="actions">
+        <button type="button" onclick="calcularPromedios()">Calcular promedio</button>
+      </div>
+
+      <div id="resultado-final">Promedio final: -</div>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
